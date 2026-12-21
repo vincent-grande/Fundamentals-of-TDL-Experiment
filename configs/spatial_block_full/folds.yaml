@@ -1,0 +1,11 @@
+paths:
+  manifest: ../../data/cosmx_nsclc/processed/spatial_full/no_leakage_manifest_all8_interface_topology.csv
+  output_manifest: ../../data/cosmx_nsclc/processed/spatial_full/folds/rotation{rotation}.csv
+split:
+  protocol: spatial_block_kfold
+  k_folds: 5
+  rotation: 0
+  tissue_key: sample_id
+  overlap_guard: exact_cell_ids
+  neighborhood_cell_ids_key: cell_keys
+  buffer_distance_px: 0.0

@@ -1,0 +1,57 @@
+paths:
+  raw_root: ../data/cosmx_nsclc/raw
+  archive_root: ../data/cosmx_nsclc/raw/archives
+  extract_root: ../data/cosmx_nsclc/raw/extracted
+
+samples:
+  - sample_id: Lung5_Rep1
+    patient_id: Lung5
+    url: https://nanostring-public-share.s3.us-west-2.amazonaws.com/SMI-Compressed/Lung5_Rep1/Lung5_Rep1+SMI+Flat+data.tar.gz
+    archive_path: ../data/cosmx_nsclc/raw/archives/Lung5_Rep1_SMI_Flat_data.tar.gz
+    extract_dir: ../data/cosmx_nsclc/raw/extracted/Lung5_Rep1
+    expected_globs: &flat_expected_globs
+      exprMat: "*exprMat_file.csv*"
+      metadata: "*metadata_file.csv*"
+      fov_positions: "*fov_positions_file.csv*"
+  - sample_id: Lung5_Rep2
+    patient_id: Lung5
+    url: https://nanostring-public-share.s3.us-west-2.amazonaws.com/SMI-Compressed/Lung5_Rep2/Lung5_Rep2+SMI+Flat+data.tar.gz
+    archive_path: ../data/cosmx_nsclc/raw/archives/Lung5_Rep2_SMI_Flat_data.tar.gz
+    extract_dir: ../data/cosmx_nsclc/raw/extracted/Lung5_Rep2
+    expected_globs: *flat_expected_globs
+  - sample_id: Lung5_Rep3
+    patient_id: Lung5
+    url: https://nanostring-public-share.s3.us-west-2.amazonaws.com/SMI-Compressed/Lung5_Rep3/Lung5_Rep3+SMI+Flat+data.tar.gz
+    archive_path: ../data/cosmx_nsclc/raw/archives/Lung5_Rep3_SMI_Flat_data.tar.gz
+    extract_dir: ../data/cosmx_nsclc/raw/extracted/Lung5_Rep3
+    expected_globs: *flat_expected_globs
+  - sample_id: Lung6
+    patient_id: Lung6
+    url: https://nanostring-public-share.s3.us-west-2.amazonaws.com/SMI-Compressed/Lung6/Lung6+SMI+Flat+data.tar.gz
+    archive_path: ../data/cosmx_nsclc/raw/archives/Lung6_SMI_Flat_data.tar.gz
+    extract_dir: ../data/cosmx_nsclc/raw/extracted/Lung6
+    expected_globs: *flat_expected_globs
+  - sample_id: Lung9_Rep1
+    patient_id: Lung9
+    url: https://nanostring-public-share.s3.us-west-2.amazonaws.com/SMI-Compressed/Lung9_Rep1/Lung9_Rep1+SMI+Flat+data.tar.gz
+    archive_path: ../data/cosmx_nsclc/raw/archives/Lung9_Rep1_SMI_Flat_data.tar.gz
+    extract_dir: ../data/cosmx_nsclc/raw/extracted/Lung9_Rep1
+    expected_globs: *flat_expected_globs
+  - sample_id: Lung9_Rep2
+    patient_id: Lung9
+    url: https://nanostring-public-share.s3.us-west-2.amazonaws.com/SMI-Compressed/Lung9_Rep2/Lung9_Rep2+SMI+Flat+data.tar.gz
+    archive_path: ../data/cosmx_nsclc/raw/archives/Lung9_Rep2_SMI_Flat_data.tar.gz
+    extract_dir: ../data/cosmx_nsclc/raw/extracted/Lung9_Rep2
+    expected_globs: *flat_expected_globs
+  - sample_id: Lung12
+    patient_id: Lung12
+    url: https://nanostring-public-share.s3.us-west-2.amazonaws.com/SMI-Compressed/Lung12/Lung12+SMI+Flat+data.tar.gz
+    archive_path: ../data/cosmx_nsclc/raw/archives/Lung12_SMI_Flat_data.tar.gz
+    extract_dir: ../data/cosmx_nsclc/raw/extracted/Lung12
+    expected_globs: *flat_expected_globs
+  - sample_id: Lung13
+    patient_id: Lung13
+    url: https://nanostring-public-share.s3.us-west-2.amazonaws.com/SMI-Compressed/Lung13/Lung13+SMI+Flat+data.tar.gz
+    archive_path: ../data/cosmx_nsclc/raw/archives/Lung13_SMI_Flat_data.tar.gz
+    extract_dir: ../data/cosmx_nsclc/raw/extracted/Lung13
+    expected_globs: *flat_expected_globs

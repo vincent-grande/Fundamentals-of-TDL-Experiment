@@ -1,0 +1,373 @@
+{
+  "data_acknowledgment": "See DATA_SOURCE_AND_ACKNOWLEDGMENT.md.",
+  "data_citation": "He et al. (2022), https://doi.org/10.1038/s41587-022-01483-z",
+  "overlap_audits": [
+    {
+      "dropped_counts": {
+        "test": 0,
+        "train": 584,
+        "val": 280
+      },
+      "final_counts": {
+        "test": 3280,
+        "train": 9248,
+        "val": 2992
+      },
+      "guard": "exact_cell_ids",
+      "initial_counts": {
+        "test": 3280,
+        "train": 9832,
+        "val": 3272
+      },
+      "passed": true,
+      "rotation": 0,
+      "shared_cell_id_counts": {
+        "train_test": 0,
+        "train_val": 0,
+        "val_test": 0
+      }
+    },
+    {
+      "dropped_counts": {
+        "test": 0,
+        "train": 1188,
+        "val": 16
+      },
+      "final_counts": {
+        "test": 3272,
+        "train": 8644,
+        "val": 3264
+      },
+      "guard": "exact_cell_ids",
+      "initial_counts": {
+        "test": 3272,
+        "train": 9832,
+        "val": 3280
+      },
+      "passed": true,
+      "rotation": 1,
+      "shared_cell_id_counts": {
+        "train_test": 0,
+        "train_val": 0,
+        "val_test": 0
+      }
+    },
+    {
+      "dropped_counts": {
+        "test": 0,
+        "train": 865,
+        "val": 278
+      },
+      "final_counts": {
+        "test": 3280,
+        "train": 8959,
+        "val": 3002
+      },
+      "guard": "exact_cell_ids",
+      "initial_counts": {
+        "test": 3280,
+        "train": 9824,
+        "val": 3280
+      },
+      "passed": true,
+      "rotation": 2,
+      "shared_cell_id_counts": {
+        "train_test": 0,
+        "train_val": 0,
+        "val_test": 0
+      }
+    },
+    {
+      "dropped_counts": {
+        "test": 0,
+        "train": 796,
+        "val": 278
+      },
+      "final_counts": {
+        "test": 3280,
+        "train": 9036,
+        "val": 2994
+      },
+      "guard": "exact_cell_ids",
+      "initial_counts": {
+        "test": 3280,
+        "train": 9832,
+        "val": 3272
+      },
+      "passed": true,
+      "rotation": 3,
+      "shared_cell_id_counts": {
+        "train_test": 0,
+        "train_val": 0,
+        "val_test": 0
+      }
+    },
+    {
+      "dropped_counts": {
+        "test": 0,
+        "train": 1032,
+        "val": 0
+      },
+      "final_counts": {
+        "test": 3272,
+        "train": 8800,
+        "val": 3280
+      },
+      "guard": "exact_cell_ids",
+      "initial_counts": {
+        "test": 3272,
+        "train": 9832,
+        "val": 3280
+      },
+      "passed": true,
+      "rotation": 4,
+      "shared_cell_id_counts": {
+        "train_test": 0,
+        "train_val": 0,
+        "val_test": 0
+      }
+    }
+  ],
+  "records": [
+    {
+      "family": "ccnn",
+      "family_label": "Cell-region CCNN",
+      "interface_contact_test_r2": -0.38917666225854,
+      "primary_test_mae": 0.7519748187734396,
+      "primary_test_r2": 0.05223464851946252,
+      "radial_gradient_test_r2": 0.24558271496659512,
+      "rotation": 0,
+      "sector_asymmetry_test_r2": 0.493645959297465,
+      "selected_epoch": 5
+    },
+    {
+      "family": "spatial_gat",
+      "family_label": "Spatial GAT",
+      "interface_contact_test_r2": 0.26259113698278014,
+      "primary_test_mae": 0.8037462415359272,
+      "primary_test_r2": 0.1619871670272734,
+      "radial_gradient_test_r2": 0.02590775186014449,
+      "rotation": 0,
+      "sector_asymmetry_test_r2": 0.06138319707176665,
+      "selected_epoch": 1
+    },
+    {
+      "family": "deepset",
+      "family_label": "DeepSet",
+      "interface_contact_test_r2": 0.2875975991527915,
+      "primary_test_mae": 0.7874463568212698,
+      "primary_test_r2": 0.20912820601331894,
+      "radial_gradient_test_r2": 0.07416011260306477,
+      "rotation": 0,
+      "sector_asymmetry_test_r2": 0.1306588128738464,
+      "selected_epoch": 3
+    },
+    {
+      "family": "ccnn",
+      "family_label": "Cell-region CCNN",
+      "interface_contact_test_r2": 0.6028917393543725,
+      "primary_test_mae": 0.5483347570116751,
+      "primary_test_r2": 0.6057788682111679,
+      "radial_gradient_test_r2": 0.3082811899928728,
+      "rotation": 1,
+      "sector_asymmetry_test_r2": 0.6086659970679633,
+      "selected_epoch": 2
+    },
+    {
+      "family": "spatial_gat",
+      "family_label": "Spatial GAT",
+      "interface_contact_test_r2": 0.4053263709311097,
+      "primary_test_mae": 0.7166687511446768,
+      "primary_test_r2": 0.31149169887892797,
+      "radial_gradient_test_r2": 0.015124988522156158,
+      "rotation": 1,
+      "sector_asymmetry_test_r2": 0.21765702682674626,
+      "selected_epoch": 2
+    },
+    {
+      "family": "deepset",
+      "family_label": "DeepSet",
+      "interface_contact_test_r2": 0.49509802344693754,
+      "primary_test_mae": 0.686886651434202,
+      "primary_test_r2": 0.3716983902805684,
+      "radial_gradient_test_r2": 0.14086815818062182,
+      "rotation": 1,
+      "sector_asymmetry_test_r2": 0.24829875711419924,
+      "selected_epoch": 2
+    },
+    {
+      "family": "ccnn",
+      "family_label": "Cell-region CCNN",
+      "interface_contact_test_r2": 0.43143964139589186,
+      "primary_test_mae": 0.5156164134223422,
+      "primary_test_r2": 0.4053911357397013,
+      "radial_gradient_test_r2": 0.18856131260841635,
+      "rotation": 2,
+      "sector_asymmetry_test_r2": 0.37934263008351077,
+      "selected_epoch": 4
+    },
+    {
+      "family": "spatial_gat",
+      "family_label": "Spatial GAT",
+      "interface_contact_test_r2": 0.3145809961978985,
+      "primary_test_mae": 0.628119585548911,
+      "primary_test_r2": 0.14907337792002096,
+      "radial_gradient_test_r2": 0.014245616288084406,
+      "rotation": 2,
+      "sector_asymmetry_test_r2": -0.016434240357856567,
+      "selected_epoch": 1
+    },
+    {
+      "family": "deepset",
+      "family_label": "DeepSet",
+      "interface_contact_test_r2": 0.37095099280081933,
+      "primary_test_mae": 0.6042852837766548,
+      "primary_test_r2": 0.20183834644979687,
+      "radial_gradient_test_r2": 0.0805671175928202,
+      "rotation": 2,
+      "sector_asymmetry_test_r2": 0.0327257000987744,
+      "selected_epoch": 1
+    },
+    {
+      "family": "ccnn",
+      "family_label": "Cell-region CCNN",
+      "interface_contact_test_r2": 0.3788729906064683,
+      "primary_test_mae": 0.5768803578736943,
+      "primary_test_r2": 0.4726698608470762,
+      "radial_gradient_test_r2": 0.1651582858580185,
+      "rotation": 3,
+      "sector_asymmetry_test_r2": 0.5664667310876841,
+      "selected_epoch": 3
+    },
+    {
+      "family": "spatial_gat",
+      "family_label": "Spatial GAT",
+      "interface_contact_test_r2": 0.40928404666708484,
+      "primary_test_mae": 0.6380759921301998,
+      "primary_test_r2": 0.3613837346925085,
+      "radial_gradient_test_r2": 0.006639760268086992,
+      "rotation": 3,
+      "sector_asymmetry_test_r2": 0.31348342271793217,
+      "selected_epoch": 1
+    },
+    {
+      "family": "deepset",
+      "family_label": "DeepSet",
+      "interface_contact_test_r2": 0.45658945488731917,
+      "primary_test_mae": 0.6202368410344037,
+      "primary_test_r2": 0.3943227412884137,
+      "radial_gradient_test_r2": 0.0978944518615733,
+      "rotation": 3,
+      "sector_asymmetry_test_r2": 0.33205602768950826,
+      "selected_epoch": 1
+    },
+    {
+      "family": "ccnn",
+      "family_label": "Cell-region CCNN",
+      "interface_contact_test_r2": 0.2503181151193775,
+      "primary_test_mae": 0.5673303122773361,
+      "primary_test_r2": 0.41150660094236385,
+      "radial_gradient_test_r2": 0.15889495218125205,
+      "rotation": 4,
+      "sector_asymmetry_test_r2": 0.5726950867653502,
+      "selected_epoch": 11
+    },
+    {
+      "family": "spatial_gat",
+      "family_label": "Spatial GAT",
+      "interface_contact_test_r2": 0.1882169990247351,
+      "primary_test_mae": 0.6141006935143041,
+      "primary_test_r2": 0.29240807276924624,
+      "radial_gradient_test_r2": -0.009592227283418575,
+      "rotation": 4,
+      "sector_asymmetry_test_r2": 0.3965991465137574,
+      "selected_epoch": 1
+    },
+    {
+      "family": "deepset",
+      "family_label": "DeepSet",
+      "interface_contact_test_r2": 0.13156378099687616,
+      "primary_test_mae": 0.656795977678628,
+      "primary_test_r2": 0.20651730402957896,
+      "radial_gradient_test_r2": 0.06593074655126219,
+      "rotation": 4,
+      "sector_asymmetry_test_r2": 0.28147082706228177,
+      "selected_epoch": 6
+    }
+  ],
+  "schema_version": 1,
+  "scope": {
+    "evaluation_scope": "within_tissue_spatial_block",
+    "n_fovs": 233,
+    "n_patches": 16384,
+    "n_patients": 5,
+    "n_samples": 8,
+    "primary_targets": [
+      "interface_contact_resid",
+      "sector_asymmetry_resid"
+    ],
+    "protocol": "spatial_block_kfold",
+    "target_vector_columns": [
+      "interface_contact_resid",
+      "radial_gradient_resid",
+      "sector_asymmetry_resid"
+    ],
+    "tissue_key": "sample_id"
+  },
+  "statistics": {
+    "ddof": 0,
+    "rotations": 5,
+    "standard_deviation": "population"
+  },
+  "summary": [
+    {
+      "family": "ccnn",
+      "family_label": "Cell-region CCNN",
+      "interface_contact_test_r2_mean": 0.254869164843514,
+      "interface_contact_test_r2_population_sd": 0.341317896930152,
+      "population_sd_ddof": 0,
+      "primary_test_mae_mean": 0.5920273318716974,
+      "primary_test_mae_population_sd": 0.08266830314031626,
+      "primary_test_r2_mean": 0.38951622285195436,
+      "primary_test_r2_population_sd": 0.1834003867288974,
+      "radial_gradient_test_r2_mean": 0.21329569112143093,
+      "radial_gradient_test_r2_population_sd": 0.056485638117651574,
+      "rotations": 5,
+      "sector_asymmetry_test_r2_mean": 0.5241632808603947,
+      "sector_asymmetry_test_r2_population_sd": 0.08147386690074472
+    },
+    {
+      "family": "spatial_gat",
+      "family_label": "Spatial GAT",
+      "interface_contact_test_r2_mean": 0.3159999099607217,
+      "interface_contact_test_r2_population_sd": 0.08469253741044203,
+      "population_sd_ddof": 0,
+      "primary_test_mae_mean": 0.6801422527748038,
+      "primary_test_mae_population_sd": 0.07134360077862358,
+      "primary_test_r2_mean": 0.2552688102575954,
+      "primary_test_r2_population_sd": 0.08459273021457202,
+      "radial_gradient_test_r2_mean": 0.010465177931010695,
+      "radial_gradient_test_r2_population_sd": 0.011759353406589764,
+      "rotations": 5,
+      "sector_asymmetry_test_r2_mean": 0.19453771055446917,
+      "sector_asymmetry_test_r2_population_sd": 0.1534605471523339
+    },
+    {
+      "family": "deepset",
+      "family_label": "DeepSet",
+      "interface_contact_test_r2_mean": 0.34835997025694876,
+      "interface_contact_test_r2_population_sd": 0.1299605211722466,
+      "population_sd_ddof": 0,
+      "primary_test_mae_mean": 0.6711302221490316,
+      "primary_test_mae_population_sd": 0.06487150505535039,
+      "primary_test_r2_mean": 0.27670099761233535,
+      "primary_test_r2_population_sd": 0.08712706668728129,
+      "radial_gradient_test_r2_mean": 0.09188411735786846,
+      "radial_gradient_test_r2_population_sd": 0.02665090115034462,
+      "rotations": 5,
+      "sector_asymmetry_test_r2_mean": 0.205042024967722,
+      "sector_asymmetry_test_r2_population_sd": 0.10869300033650241
+    }
+  ],
+  "title": "CosMx spatial-block results"
+}

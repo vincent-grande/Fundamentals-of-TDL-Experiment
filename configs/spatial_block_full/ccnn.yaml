@@ -1,0 +1,124 @@
+experiment:
+  seed: 42
+paths:
+  manifest: ../../data/cosmx_nsclc/processed/spatial_full/no_leakage_manifest_all8_interface_topology.csv
+  output_dir: ../../outputs/spatial_block_full/rotation{rotation}/ccnn_seed42
+split:
+  protocol: spatial_block_kfold
+  k_folds: 5
+  rotation: 0
+  tissue_key: sample_id
+  overlap_guard: exact_cell_ids
+  neighborhood_cell_ids_key: cell_keys
+  buffer_distance_px: 0.0
+target_vector:
+  name: split_fitted_interface_topology
+  columns:
+  - interface_contact_resid
+  - radial_gradient_resid
+  - sector_asymmetry_resid
+  primary_columns:
+  - interface_contact_resid
+  - sector_asymmetry_resid
+  refit_residualizer_per_split: true
+  raw_columns:
+  - interface_contact_raw
+  - radial_gradient_raw
+  - sector_asymmetry_raw
+  residual_columns:
+  - interface_contact_resid
+  - radial_gradient_resid
+  - sector_asymmetry_resid
+  control_columns:
+  - target_value
+  - patch_tumor_fraction
+  - patch_immune_fraction
+  ridge_alpha: 0.001
+  loss_weights:
+    interface_contact_resid: 1.0
+    radial_gradient_resid: 0.25
+    sector_asymmetry_resid: 1.0
+cover:
+  k_neighbors: 4
+  radius: null
+  n_pca_components: 8
+  n_bins: 3
+  overlap: 0.1
+  min_region_size: 3
+  max_fit_cells: 20000
+  include_coordinate_covers: true
+  include_count_cover: true
+  include_density_cover: true
+  include_signature_covers: true
+  gene_names_path: ../../data/cosmx_nsclc/processed/spatial_full/no_leakage_manifest_all8_sample.gene_names.json
+  signature_min_genes: 2
+  signature_cover_include:
+  - tumor_epithelial
+  - stromal_caf_ecm
+  - endothelial_perivascular
+  signature_cover_mode: upper
+  signature_high_quantile: 0.75
+  signature_high_quantiles:
+  - 0.55
+  - 0.7
+  - 0.85
+  include_rna_interface_covers: true
+  rna_interface_scalar_include:
+  - rna_local_tumor
+  - rna_local_immune
+  - rna_interface_mix
+  - rna_tumor_immune_contrast
+  rna_interface_k_neighbors: 16
+  rna_interface_high_quantile: 0.7
+  rna_interface_high_quantiles:
+  - 0.55
+  - 0.7
+  - 0.85
+  include_center_neighbor_regions: true
+  center_neighbor_region_k: 100
+  center_neighbor_region_sizes:
+  - 25
+  - 50
+  - 100
+  center_neighbor_sector_count: 4
+  include_center_neighbor_pair_regions: false
+  center_neighbor_pair_region_k: 100
+  rank2_edge_features: topology
+  deduplicate_regions: true
+  include_region_type_features: true
+model:
+  kind: cosmx_topo_patch_residual_rank2
+  hidden_dim: 96
+  dropout: 0.12
+  n_rank1_layers: 1
+  n_rank2_layers: 1
+  center_readout: true
+  rank2_edge_dim: 5
+  patch_logit_scale_init: 0.2
+  patch_logit_scale_trainable: true
+  patch_delta_zero_init: false
+  target_vector_zero_init: true
+  use_region_type_encoder: true
+  region_type_encoder_mode: add
+  target_vector_head_layers: 1
+training:
+  epochs: 30
+  patience: 6
+  learning_rate: 0.0007
+  weight_decay: 0.0002
+  label_smoothing: 0.0
+  classification_loss_weight: 0.0
+  target_value_loss_weight: 0.0
+  target_vector_loss_weight: 1.0
+  target_vector_loss: mse
+  selection_metric: primary_interface_vector_r2_mean
+  selection_direction: maximize
+  shuffle_training: true
+  shuffle_seed: 42
+  gradient_accumulation_steps: 8
+evaluation:
+  evaluate_test: true
+performance:
+  complex_cache_workers: 4
+logging:
+  log_every_patches: 256

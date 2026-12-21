@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tdlbook-cosmx-interface-topology"
+version = "1.0.0"
+description = "CosMx interface-topology experiment for Fundamentals of Topological Deep Learning"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy==1.26.4",
+  "pandas>=2.2,<2.3",
+  "pyyaml>=6.0,<7",
+  "scikit-learn==1.5.2",
+  "scipy==1.14.1",
+  "torch==2.6.0",
+]
+
+[project.optional-dependencies]
+notebook = [
+  "ipykernel>=6.29,<7",
+  "jupyterlab>=4.2,<5",
+  "matplotlib>=3.9,<3.10",
+]
+test = [
+  "pytest>=8.3,<9",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
